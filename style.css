@@ -1,0 +1,28 @@
+body{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+
+.loader {
+  width: 15px;
+  aspect-ratio: 1;
+  background: #000;
+  border-radius: 50%;
+  animation: l6 1s infinite linear alternate;
+}
+
+@keyframes l6 {
+  0% {
+    box-shadow: 15px 0 #000, -25px 0 #000;
+  }
+  50% {
+    box-shadow: 15px 0 #000, -15px 0 #000;
+  }
+  100% {
+    box-shadow: 25px 0 #000, -15px 0 #000;
+  }
+}
